@@ -2,8 +2,11 @@
 Toggles target's inventory ability.
 
 /pouch [target] inventory [true/false]
+
 /pouch [target] armor [true/false]
+
 /pouch [target] offhand [true/false]
+
 /pouch [target] craft [true/false]
 
 ## Inventory size commands
